@@ -2,7 +2,7 @@
 
 **Institute:** Red & White Skill Education  
 **Subject:** Deep Learning  
-**Deliverables:** `DL_PR6.ipynb`, `DL_PR6.html`, `plots/`, `requirements.txt`, `README.md`, and `video/` placeholder + walkthrough script.
+**Deliverables:** `DL_PR6.ipynb`, `DL_PR6.html`, `DL_PR6_Prath_Udhnawala_11120.mp4`, `plots/`, `requirements.txt`, and `README.md`.
 
 ---
 
@@ -95,13 +95,10 @@ Evaluated `distilbert-base-uncased-finetuned-sst-2-english` (fine-tuned on SST-2
 
 ## Video
 
-> **Note:** The final recorded walkthrough video (5–10 minutes, face picture-in-picture + screen recording) **will be previewed directly here in `README.md`**. Until the final recording is uploaded, the placeholder video and preview card below sit in its place.
+> **Note:** The final recorded walkthrough video (5–10 minutes, face picture-in-picture + screen recording) **will be previewed directly here in `README.md`** once the final recording is uploaded.
 
-[![Video Walkthrough Placeholder — Click to open placeholder MP4](video/video_preview_placeholder.png)](video/DL_PR6_YourName_GRID.mp4)
-
-- **Placeholder Video File:** [`video/DL_PR6_YourName_GRID.mp4`](video/DL_PR6_YourName_GRID.mp4) (5s 1280×720 placeholder MP4; replace with your actual recording or drag-and-drop the `.mp4` directly into this section on GitHub to render an inline video player preview).
+- **Video File (Placeholder):** [`DL_PR6_Prath_Udhnawala_11120.mp4`](DL_PR6_Prath_Udhnawala_11120.mp4) (5s `1280×720` placeholder MP4; replace with your final recording or drag-and-drop the `.mp4` directly into this section on GitHub to render an inline video preview).
 - **Video Link (Google Drive / Unlisted YouTube):** `[PLACEHOLDER — Paste Google Drive (Anyone with link) or Unlisted YouTube URL here]`
-- **Recording Guide & Script:** See [`video/PLACEHOLDER_DL_PR6_YourName_GRID.txt`](video/PLACEHOLDER_DL_PR6_YourName_GRID.txt) and [`video/VIDEO_SCRIPT.md`](video/VIDEO_SCRIPT.md) for the full 7-concept verbal walkthrough and live `text_toolkit()` demo checklist.
 
 ---
 
@@ -109,16 +106,25 @@ Evaluated `distilbert-base-uncased-finetuned-sst-2-english` (fine-tuned on SST-2
 
 ```text
 .
-├── DL_PR6.ipynb                              # Complete executed notebook (Tasks 1–6)
-├── DL_PR6.html                               # HTML export of the executed notebook
-├── requirements.txt                          # Exact pinned Python library versions
-├── README.md                                 # Project documentation, results & video preview
-├── plots/                                    # All 13 generated figures (incl. 7 required plots)
-└── video/
-    ├── DL_PR6_YourName_GRID.mp4              # Playable MP4 video placeholder (replace with recording)
-    ├── video_preview_placeholder.png         # Preview card thumbnail displayed in README.md
-    ├── PLACEHOLDER_DL_PR6_YourName_GRID.txt  # Video deliverable placeholder & checklist
-    └── VIDEO_SCRIPT.md                       # 5–10 min walkthrough script covering all 7 concepts
+├── DL_PR6.ipynb                         # Complete executed notebook (Tasks 1–6)
+├── DL_PR6.html                          # HTML export of the executed notebook
+├── DL_PR6_Prath_Udhnawala_11120.mp4     # Walkthrough video placeholder (5–10 min Face PiP + screen)
+├── requirements.txt                     # Exact pinned Python library versions
+├── README.md                            # Project documentation, results & video preview
+└── plots/                               # All 13 generated figures (incl. 7 required rubric plots)
+    ├── attention_scratch.png
+    ├── attention_heads.png
+    ├── head_entropy.png
+    ├── positional_encoding.png
+    ├── learned_position_similarity.png
+    ├── parameter_distribution.png
+    ├── bidirectional_attention.png
+    ├── causal_mask.png
+    ├── gpt2_causal_attention.png
+    ├── cross_attention.png
+    ├── confusion_matrix.png
+    ├── truncation_accuracy.png
+    └── time_vs_length.png
 ```
 
 To reproduce locally:
