@@ -1,0 +1,7 @@
+# Assessment / reference file
+PR. 6.docx
+
+# Jupyter & Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
